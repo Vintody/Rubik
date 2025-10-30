@@ -1,0 +1,43 @@
+<html>
+  <head><title></title>
+  </head>
+  <style>
+    body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .rubik{
+      display: grid;
+      grid-template-columns: repeat(3, 60px);
+      grid-template-rows: repeat(3, 60px);
+      gap: 3px;
+    }
+
+    .cell{
+      width: 60px;
+      height: 60px;
+    }
+
+    .merah{background-color: red;}
+    .ijo{background-color: green;}
+    .kuning{background-color: yellow;}
+  </style>
+  <body>
+    <div class="rubik">
+      <div class=" cell merah"></div>
+      <div class="cell ijo"></div>
+      <div class="cell kuning"></div>
+      
+      <div class="cell merah"></div>
+      <div class="cell ijo"></div>
+      <div class="cell kuning"></div>
+
+      <div class="cell merah"></div>
+      <div class="cell ijo"></div>
+      <div class="cell kuning"></div>
+    </div>
+  </body>
+</html>
